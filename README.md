@@ -144,8 +144,8 @@ Train and validation stay close for about 20 epochs, then a small generalization
 ## Quickstart
 
 ```bash
-git clone https://github.com/AtharvaThorat/tensorless.git
-cd tensorless
+git clone https://github.com/AtharvaThorat/tensorless-numpy-neural-networks.git
+cd tensorless-numpy-neural-networks
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
