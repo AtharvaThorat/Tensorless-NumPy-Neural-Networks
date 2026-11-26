@@ -144,7 +144,7 @@ Train and validation stay close for about 20 epochs, then a small generalization
 ## Quickstart
 
 ```bash
-git clone https://github.com/<your-username>/tensorless.git
+git clone https://github.com/AtharvaThorat/tensorless.git
 cd tensorless
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -236,4 +236,4 @@ Built while studying deep learning at USC. The numerical gradient helpers in `gr
 
 ---
 
-<sub>Built by **Atharva Thorat** · MS Computer Science @ USC</sub>
+<sub>Built by **Atharva Thorat** · [@AtharvaThorat](https://github.com/AtharvaThorat) · MS Computer Science @ USC</sub>
