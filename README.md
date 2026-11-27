@@ -144,8 +144,8 @@ Train and validation stay close for about 20 epochs, then a small generalization
 ## Quickstart
 
 ```bash
-git clone https://github.com/AtharvaThorat/tensorless-numpy-neural-networks.git
-cd tensorless-numpy-neural-networks
+git clone https://github.com/AtharvaThorat/Tensorless-NumPy-Neural-Networks.git
+cd Tensorless-NumPy-Neural-Networks
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
@@ -201,7 +201,7 @@ The full walkthrough, with every check and training run and its original outputs
 ## Repository structure
 
 ```
-tensorless/
+Tensorless-NumPy-Neural-Networks/
 ├── tensorless/
 │   ├── layers.py       # flatten, fc, leaky_relu, dropout, cross_entropy, softmax, sequential
 │   ├── optim.py        # SGD, SGDM, RMSProp, Adam
